@@ -1,0 +1,24 @@
+﻿ID,Asset Tag,Category,Brand,Model,Serial No,Purchased,Warranty Exp,Status,Assigned To,Department
+1,AST-0001,Laptop,Dell,Latitude 5430,DL5430-0001,2024-06-01,2026-10-14,Active,Ravi Kumar,IT
+2,AST-0002,Laptop,HP,ProBook 450 G9,HP450-0002,2025-03-28,2027-03-28,Active,Anita Sharma,HR
+3,AST-0003,Laptop,Lenovo,ThinkPad E14,LN-E14-0003,2025-07-06,2027-07-06,Active,Suresh Patil,Finance
+4,AST-0004,Laptop,Apple,MacBook Air M2,APL-MBA-0004,2026-01-22,2028-01-22,Active,Divya Nair,Marketing
+5,AST-0005,Desktop,Dell,OptiPlex 7010,DL7010-0005,2024-12-18,2026-11-28,Active,Meena Rao,Sales
+6,AST-0006,Desktop,HP,ProDesk 400 G9,HP400-0006,2025-08-25,2027-10-04,Available,,
+7,AST-0007,Monitor,Dell,UltraSharp U2422H,DL-U2422-0007,2025-10-14,2027-10-14,Active,Ravi Kumar,IT
+8,AST-0008,Monitor,Samsung,Samsung S24,SM-S24-0008,2025-11-03,2027-11-03,Active,Arjun Reddy,Operations
+9,AST-0009,Monitor,HP,P22v G5,HP-P22-0009,2024-09-09,2026-10-29,Retired,,
+10,AST-0010,Keyboard,Logitech,K380,LG-K380-0010,2026-05-02,2027-05-02,Active,Anita Sharma,HR
+11,AST-0011,Mouse,Logitech,MX Master 3S,LG-MX3S-0011,2026-05-02,2027-05-02,Active,Suresh Patil,Finance
+12,AST-0012,Printer,HP,LaserJet Pro M404,HP-LJ-0012,2024-02-22,2026-01-22,In Repair,,
+13,AST-0013,Router,Cisco,Catalyst 1000,CS-C1000-0013,2025-07-06,2026-12-13,Available,,
+14,AST-0014,Laptop,Lenovo,IdeaPad Slim 5,LN-IP5-0014,2026-08-10,2028-08-09,Available,,
+15,AST-0015,Laptop,Asus,VivoBook 15,AS-VB15-0015,2026-06-21,2028-06-20,Active,Pooja Hegde,Finance
+16,AST-0016,Laptop,Dell,Latitude 7420,DL7420-0016,2023-11-14,2025-11-18,In Repair,,
+17,AST-0017,Docking Station,Dell,Dell WD19,DL-WD19-0017,2026-01-22,2028-01-22,Active,Kiran Gowda,IT
+18,AST-0018,Scanner,HP,ScanJet Pro 2000,HP-SJ-0018,2025-03-28,2026-12-08,Available,,
+19,AST-0019,Laptop,Lenovo,ThinkPad T14,LN-T14-0019,2026-03-13,2028-03-12,Active,Manoj Shetty,Sales
+20,AST-0020,Monitor,Lenovo,Lenovo L24,LN-L24-0020,2026-03-13,2028-03-12,Active,Sneha Iyer,Operations
+21,AST-0021,Headset,Logitech,H390,LG-H390-0021,2026-07-21,2027-07-21,Available,,
+22,AST-0022,Tablet,Samsung,Galaxy Tab S8,SM-TS8-0022,2025-07-06,2026-08-10,Active,Divya Nair,Marketing
+23,AST-0023,Desktop,Apple,iMac 24,APL-IM24-0023,2026-05-02,2028-05-01,Active,Meena Rao,Sales
